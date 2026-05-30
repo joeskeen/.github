@@ -1,3 +1,5 @@
+[![Sponsor me](https://img.shields.io/github/sponsors/joeskeen?label=Sponsors&logo=githubsponsors)](https://github.com/sponsors/joeskeen)
+
 # Hi, I'm Joe 🤠
 
 I design systems that are clear, predictable, and maintainable — whether that’s Linux tooling, distributed secrets architectures, Minecraft mechanics research, 
